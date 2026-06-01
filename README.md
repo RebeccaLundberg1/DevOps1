@@ -56,4 +56,5 @@ CI-pipeline körs på den senaste versionen av Ubuntu och kommer triggas vid pus
 4. Kollar så att kodstilen följer Pythonstandard men med radlängd max 120 tecken med Flake8.
 5. Kollar så att koden är konsekvent formaterad med Black
 6. Kollar så att argument och returvärden är korrekt typade med Mypy. 
-7. Kör unittesterna i test_calculator.py
+7. Kör unittesterna i test_calculator.py 
+
